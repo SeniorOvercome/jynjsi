@@ -1,0 +1,61 @@
+{
+  "note": "Descriptive UI labels for source records that expose internal names only. These are not official in-game titles. IDs and variable amounts are preserved.",
+  "entries": {
+    "GainRandomMinorBoonGainRandomMinorAffliction": {
+      "ru": { "name": "Малое благословение за малое проклятие", "description": "Получить случайное малое благословение.\nПолучить случайное малое проклятие." },
+      "en": { "name": "Random Minor Boon for a Minor Affliction", "description": "Gain a random Minor Boon.\nGain a random Minor Affliction." }
+    },
+    "GainSpecMajorBoonGainThreeRandomAfflictions": {
+      "ru": { "name": "Большое благословение за три проклятия", "description": "Получить указанное большое благословение.\nПолучить три случайных проклятия." },
+      "en": { "name": "Specified Major Boon for Three Afflictions", "description": "Gain the specified Major Boon.\nGain three random Afflictions." }
+    },
+    "GainSpecMajorBoonLoseRandomMinorBoon": {
+      "ru": { "name": "Большое благословение взамен малого", "description": "Получить указанное большое благословение.\nПотерять случайное малое благословение." },
+      "en": { "name": "Specified Major Boon for a Minor Boon", "description": "Gain the specified Major Boon.\nLose a random Minor Boon." }
+    },
+    "GainSpecMinorBoonGainRandomMinorAffliction": {
+      "ru": { "name": "Указанное малое благословение за проклятие", "description": "Получить указанное малое благословение.\nПолучить случайное малое проклятие." },
+      "en": { "name": "Specified Minor Boon for a Random Affliction", "description": "Gain the specified Minor Boon.\nGain a random Minor Affliction." }
+    },
+    "GainSpecMinorBoonGainSpecMinorAffliction": {
+      "ru": { "name": "Малое благословение за указанное проклятие", "description": "Получить указанное малое благословение.\nПолучить указанное малое проклятие." },
+      "en": { "name": "Specified Minor Boon for a Specified Affliction", "description": "Gain the specified Minor Boon.\nGain the specified Minor Affliction." }
+    },
+    "GainThreeRandomMinorBoonsGainSpecMajorAffliction": {
+      "ru": { "name": "Три малых благословения за большое проклятие", "description": "Получить три случайных малых благословения.\nПолучить указанное большое проклятие." },
+      "en": { "name": "Three Minor Boons for a Major Affliction", "description": "Gain three random Minor Boons.\nGain the specified Major Affliction." }
+    },
+    "LoseRandomMinorAfflictionLoseRandomMinorBoon": {
+      "ru": { "name": "Снять случайное проклятие ценой благословения", "description": "Снять случайное малое проклятие.\nПотерять случайное малое благословение." },
+      "en": { "name": "Remove a Random Affliction for a Minor Boon", "description": "Remove a random Minor Affliction.\nLose a random Minor Boon." }
+    },
+    "LoseSpecMinorAfflictionGainRandomMinorAffliction": {
+      "ru": { "name": "Заменить указанное малое проклятие случайным", "description": "Снять указанное малое проклятие.\nПолучить случайное малое проклятие." },
+      "en": { "name": "Replace a Specified Affliction with a Random One", "description": "Remove the specified Minor Affliction.\nGain a random Minor Affliction." }
+    },
+    "LoseSpecMinorAfflictionLoseSpecificMinorBoon": {
+      "ru": { "name": "Снять указанное проклятие ценой благословения", "description": "Снять указанное малое проклятие.\nПотерять указанное малое благословение." },
+      "en": { "name": "Remove a Specified Affliction for a Minor Boon", "description": "Remove the specified Minor Affliction.\nLose the specified Minor Boon." }
+    },
+    "TakeDamageMinorBoonSpecific": {
+      "ru": { "name": "Указанное благословение за небольшой урон", "description": "Получить указанное благословение.\nПолучить небольшой урон." },
+      "en": { "name": "Specified Boon for Minor Damage", "description": "Gain the specified Boon.\nTake a small amount of damage." }
+    },
+    "TakeDamageMajorBoonSpecific": {
+      "ru": { "name": "Указанное благословение за большой урон", "description": "Получить указанное благословение.\nПолучить большой урон." },
+      "en": { "name": "Specified Boon for Major Damage", "description": "Gain the specified Boon.\nTake a large amount of damage." }
+    },
+    "TakeDamageMinorBoonRandom": {
+      "ru": { "name": "Случайное благословение за небольшой урон", "description": "Получить случайное благословение.\nПолучить небольшой урон." },
+      "en": { "name": "Random Boon for Minor Damage", "description": "Gain a random Boon.\nTake a small amount of damage." }
+    },
+    "TakeDamageMajorBoonRandom": {
+      "ru": { "name": "Случайное благословение за большой урон", "description": "Получить случайное благословение.\nПолучить большой урон." },
+      "en": { "name": "Random Boon for Major Damage", "description": "Gain a random Boon.\nTake a large amount of damage." }
+    },
+    "GainWaterLoseMinorBoon": {
+      "ru": { "name": "Святая вода ценой малого благословения", "description": "Получить святую воду.\nПотерять малое благословение." },
+      "en": { "name": "Sacred Water for a Minor Boon", "description": "Gain Sacred Water.\nLose a Minor Boon." }
+    }
+  }
+}

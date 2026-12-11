@@ -1,0 +1,56 @@
+{
+  "appId": "io.github.nicolayka.marketritual",
+  "productName": "Exile Compass",
+  "directories": {
+    "output": "release/compact",
+    "buildResources": "assets"
+  },
+  "electronDist": "node_modules/electron/dist",
+  "asar": true,
+  "npmRebuild": false,
+  "files": [
+    "dist/main/**/*",
+    "dist/renderer/**/*",
+    "assets/exilecompass.ico",
+    "assets/trial-screen.ps1",
+    "assets/farm-pause-reader.ps1",
+    "assets/clone-frames.ps1",
+    "assets/exilecompass-icon-256.png",
+    "data/tab-grids.json",
+    "LICENSE",
+    "assets/licenses/NeverSink-Filter-for-PoE2-LICENSE.txt",
+    "assets/licenses/Exile-UI-LICENSE.txt",
+    "assets/game-launcher.ps1",
+    "!**/*.map",
+    "!node_modules/uiohook-napi/prebuilds/{darwin-*,linux-*,win32-arm64}/**/*",
+    "!node_modules/uiohook-napi/libuiohook/**/*",
+    "!node_modules/uiohook-napi/src/**/*",
+    "!node_modules/koffi/**/*.{cc,hh,h,c,inc,def}"
+  ],
+  "asarUnpack": [
+    "assets/farm-pause-reader.ps1",
+    "assets/clone-frames.ps1",
+    "assets/trial-screen.ps1",
+    "node_modules/koffi/**/*",
+    "node_modules/@koromix/**/*",
+    "node_modules/uiohook-napi/**/*",
+    "node_modules/node-gyp-build/**/*"
+  ],
+  "win": {
+    "icon": "assets/exilecompass.ico",
+    "target": [
+      {
+        "target": "portable",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "artifactName": "ExileCompass-${version}-win-${arch}.${ext}"
+  },
+  "compression": "maximum",
+  "electronLanguages": [
+    "ru",
+    "en-US"
+  ]
+}

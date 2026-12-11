@@ -1,0 +1,11 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+Item Class: Stackable Currency
+Rarity: Currency
+Scroll of Wisdom
+--------
+Stack Size: 31/40
+--------
+Identifies an item
+--------
+Right click this item then left click an unidentified item to apply it.
+Shift click to unstack.

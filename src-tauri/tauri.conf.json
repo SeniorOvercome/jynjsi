@@ -1,0 +1,59 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Exile Compass",
+  "mainBinaryName": "ExileCompass",
+  "version": "0.1.8",
+  "identifier": "io.github.nicolayka.marketritual",
+  "build": {
+    "beforeBuildCommand": "npm run tauri:full:prepare",
+    "frontendDist": "../dist/tauri",
+    "beforeDevCommand": "node scripts/tauri-dev-server.mjs",
+    "devUrl": "http://localhost:1420",
+    "additionalWatchFolders": [
+      "../dist/tauri-service"
+    ]
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "settings",
+        "title": "Exile Compass",
+        "url": "index.html?view=settings",
+        "width": 980,
+        "height": 740,
+        "minWidth": 720,
+        "minHeight": 520,
+        "visible": false,
+        "additionalBrowserArgs": "--autoplay-policy=no-user-gesture-required --disable-background-timer-throttling --disable-renderer-backgrounding"
+      },
+      {
+        "label": "overlay",
+        "title": "Exile Compass Overlay",
+        "url": "index.html",
+        "width": 1280,
+        "height": 720,
+        "visible": false,
+        "transparent": true,
+        "decorations": false,
+        "shadow": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "focus": false,
+        "focusable": false,
+        "resizable": false,
+        "additionalBrowserArgs": "--autoplay-policy=no-user-gesture-required --disable-background-timer-throttling --disable-renderer-backgrounding"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' asset: data: https://web.poecdn.com https://www.pathofexile.com; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost; media-src 'self' blob: data: https://www.filterblade.xyz",
+      "devCsp": "default-src 'self'; img-src 'self' asset: data: https://web.poecdn.com https://www.pathofexile.com; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost http://localhost:1420 ws://localhost:1420; media-src 'self' blob: data: https://www.filterblade.xyz"
+    }
+  },
+  "bundle": {
+    "active": false,
+    "icon": [
+      "../assets/exilecompass.ico",
+      "../assets/exilecompass-icon-256.png"
+    ]
+  }
+}
